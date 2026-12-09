@@ -1,0 +1,215 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://www.404604.xyz/
+Subject: WMP
+Date: Wed, 09 Dec 2026 16:16:25 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--c4gMSQqKZDDKwfemxxptTnsAbYx5fW6ou7jYaNhgk7----"
+
+
+------MultipartBoundary--c4gMSQqKZDDKwfemxxptTnsAbYx5fW6ou7jYaNhgk7----
+Content-Type: text/html
+Content-ID: <frame-4F5B068E21D303B1C05098259CF0E984@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://www.404604.xyz/
+
+<!DOCTYPE html><html class=3D"js-focus-visible" data-js-focus-visible=3D"">=
+<head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dwin=
+dows-1252"><link rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-f60a9=
+bcc-a88b-4dc1-8d15-f7bb26662b9e@mhtml.blink" />
+  <link rel=3D"icon" type=3D"image/png" href=3D"https://www.404604.xyz/favi=
+con.png">
+  <title>WMP</title>
+ =20
+ =20
+</head>
+<body>
+
+  <h1>404604?, xyz?, Why?</h1>
+
+  <label class=3D"upload-btn">
+    <svg width=3D"16" height=3D"16" viewBox=3D"0 0 24 24" fill=3D"none" str=
+oke=3D"currentColor" stroke-width=3D"2" stroke-linecap=3D"round" stroke-lin=
+ejoin=3D"round" style=3D"color:var(--accent)">
+      <path d=3D"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+      <polyline points=3D"17 8 12 3 7 8"></polyline>
+      <line x1=3D"12" y1=3D"3" x2=3D"12" y2=3D"15"></line>
+    </svg>
+    Upload your own .mid
+    <input type=3D"file" id=3D"fileInput" accept=3D".mid,.midi">
+  </label>
+
+  <div class=3D"presets-section">
+    <h2>Pick a preset</h2>
+    <div class=3D"preset-list" id=3D"presetList">
+      <button class=3D"preset-btn" data-src=3D"C-Minor.mid">C Minor</button=
+>
+      <button class=3D"preset-btn" data-src=3D"Can-Opener.mid">Can Opener</=
+button>
+      <button class=3D"preset-btn" data-src=3D"Defeat-MARROWCORE.mid">Defea=
+t MARROWCORE</button>
+      <button class=3D"preset-btn" data-src=3D"Erika.mid">Erika</button>
+      <button class=3D"preset-btn" data-src=3D"Shreksophone.mid">Shreksopho=
+ne</button>
+      <button class=3D"preset-btn" data-src=3D"intro-music.mid">Intro Music=
+?</button>
+      <button class=3D"preset-btn" data-src=3D"m64bowsr.mid">M64 Bowser?</b=
+utton>
+    </div>
+  </div>
+
+  <div class=3D"player-wrapper">
+    <div class=3D"player-container" id=3D"playerContainer">
+      <midi-visualizer type=3D"piano-roll" id=3D"viz"><template shadowmode=
+=3D"open">
+
+<slot>
+</slot>
+</template><div></div></midi-visualizer>
+    </div>
+
+    <div class=3D"volume-panel">
+      <span class=3D"volume-label">Vol</span>
+      <input type=3D"range" class=3D"volume-slider" id=3D"volSlider" min=3D=
+"0" max=3D"100" value=3D"75">
+      <span class=3D"volume-value" id=3D"volValue">75</span>
+    </div>
+  </div>
+
+  <a href=3D"https://www.404604.xyz/Old" class=3D"old-site-btn">Old Site</a=
+>
+
+
+
+
+
+
+</body></html>
+------MultipartBoundary--c4gMSQqKZDDKwfemxxptTnsAbYx5fW6ou7jYaNhgk7----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-f60a9bcc-a88b-4dc1-8d15-f7bb26662b9e@mhtml.blink
+
+@charset "windows-1252";
+
+:root { --bg: #0a0a0f; --surface: #13131a; --surface-2: #1a1a24; --border: =
+#2a2a3a; --accent: #6c63ff; --accent-hover: #7c74ff; --text: #e8e8f0; --tex=
+t-dim: #8888a0; --radius: 12px; }
+
+* { box-sizing: border-box; }
+
+body { background: var(--bg); color: var(--text); font-family: Inter, syste=
+m-ui, -apple-system, sans-serif; min-height: 100vh; margin: 0px; display: f=
+lex; flex-direction: column; align-items: center; gap: 2rem; padding: 3rem =
+1.5rem; }
+
+h1 { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; margin:=
+ 0px; background: linear-gradient(135deg, rgb(255, 255, 255) 0%, rgb(160, 1=
+60, 255) 100%) text; -webkit-text-fill-color: transparent; }
+
+h2 { font-size: 0.85rem; font-weight: 500; color: var(--text-dim); text-tra=
+nsform: uppercase; letter-spacing: 0.08em; margin: 0px 0px 0.5rem; }
+
+.upload-btn { display: inline-flex; align-items: center; gap: 0.5rem; backg=
+round: var(--surface); color: var(--text); border: 1.5px dashed var(--borde=
+r); padding: 0.85rem 1.75rem; border-radius: var(--radius); cursor: pointer=
+; font-size: 0.95rem; font-weight: 500; transition: border-color 0.2s, back=
+ground 0.2s; box-shadow: rgba(108, 99, 255, 0.1) 0px 0px 15px; }
+
+.upload-btn:hover { border-color: var(--accent); background: var(--surface-=
+2); box-shadow: rgba(108, 99, 255, 0.25) 0px 0px 20px; }
+
+input[type=3D"file"] { display: none; }
+
+.presets-section { width: 100%; max-width: 700px; }
+
+.preset-list { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+.preset-btn { background: var(--surface); color: var(--text-dim); border: 1=
+px solid var(--border); padding: 0.55rem 1.1rem; border-radius: 8px; cursor=
+: pointer; font-size: 0.88rem; font-weight: 500; transition: 0.15s; box-sha=
+dow: rgba(108, 99, 255, 0.05) 0px 0px 8px; }
+
+.preset-btn:hover { background: var(--surface-2); color: var(--text); borde=
+r-color: rgb(58, 58, 80); box-shadow: rgba(108, 99, 255, 0.2) 0px 0px 12px;=
+ }
+
+.preset-btn.active { background: var(--accent); color: rgb(255, 255, 255); =
+border-color: var(--accent); box-shadow: rgba(108, 99, 255, 0.4) 0px 0px 18=
+px; }
+
+.player-wrapper { display: flex; align-items: stretch; gap: 0.75rem; width:=
+ 100%; max-width: 840px; }
+
+.player-container { flex: 1 1 0%; min-width: 0px; overflow: hidden; display=
+: flex; flex-direction: column; gap: 0.75rem; background: var(--surface); b=
+order: 1px solid var(--border); border-radius: var(--radius); padding: 1.25=
+rem 1.25rem 1.5rem; box-shadow: rgba(108, 99, 255, 0.08) 0px 0px 30px; }
+
+midi-player { display: block; width: 100%; }
+
+midi-player::part(control-panel) { background: transparent; color: var(--te=
+xt); }
+
+midi-player::part(play-button) { color: var(--text); }
+
+midi-player::part(seek-bar) { accent-color: var(--accent); }
+
+midi-visualizer { display: block; width: 100%; height: 280px; border-radius=
+: 8px; background: var(--bg); overflow: hidden; box-shadow: rgba(108, 99, 2=
+55, 0.1) 0px 0px 20px inset, rgba(108, 99, 255, 0.06) 0px 0px 15px; }
+
+midi-visualizer .piano-roll-visualizer { width: 100%; height: 100%; overflo=
+w: auto; border-radius: 8px; scrollbar-width: thin; scrollbar-color: #3a3a5=
+5 var(--bg); }
+
+midi-visualizer .piano-roll-visualizer::-webkit-scrollbar { width: 6px; hei=
+ght: 6px; }
+
+midi-visualizer .piano-roll-visualizer::-webkit-scrollbar-track { backgroun=
+d: var(--bg); border-radius: 3px; }
+
+midi-visualizer .piano-roll-visualizer::-webkit-scrollbar-thumb { backgroun=
+d: rgb(58, 58, 85); border-radius: 3px; }
+
+midi-visualizer .piano-roll-visualizer::-webkit-scrollbar-thumb:hover { bac=
+kground: var(--accent); }
+
+.track-name { font-size: 0.85rem; color: var(--text-dim); font-weight: 500;=
+ }
+
+.volume-panel { display: flex; flex-direction: column; align-items: center;=
+ justify-content: center; gap: 0.5rem; background: var(--surface); border: =
+1px solid var(--border); border-radius: var(--radius); padding: 1rem 0.6rem=
+; box-shadow: rgba(108, 99, 255, 0.06) 0px 0px 15px; }
+
+.volume-label { font-size: 0.7rem; color: var(--text-dim); text-transform: =
+uppercase; letter-spacing: 0.05em; writing-mode: vertical-rl; transform: ro=
+tate(180deg); }
+
+.volume-slider { writing-mode: vertical-lr; direction: rtl; width: 6px; hei=
+ght: 200px; appearance: none; background: var(--surface-2); border-radius: =
+3px; outline: none; cursor: pointer; }
+
+.volume-slider::-webkit-slider-thumb { appearance: none; width: 14px; heigh=
+t: 14px; border-radius: 50%; background: var(--accent); box-shadow: rgba(10=
+8, 99, 255, 0.5) 0px 0px 8px; cursor: pointer; transition: transform 0.15s,=
+ box-shadow 0.15s; }
+
+.volume-slider::-webkit-slider-thumb:hover { transform: scale(1.2); box-sha=
+dow: rgba(108, 99, 255, 0.7) 0px 0px 14px; }
+
+.volume-value { font-size: 0.75rem; color: var(--text-dim); font-variant-nu=
+meric: tabular-nums; }
+
+.old-site-btn { position: fixed; bottom: 1.25rem; right: 1.25rem; backgroun=
+d: var(--surface); color: var(--text-dim); border: 1px solid var(--border);=
+ padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.85rem; font-weight:=
+ 500; text-decoration: none; z-index: 9999; transition: 0.15s; box-shadow: =
+rgba(108, 99, 255, 0.05) 0px 0px 8px; }
+
+.old-site-btn:hover { background: var(--surface-2); color: var(--text); bor=
+der-color: var(--accent); box-shadow: rgba(108, 99, 255, 0.2) 0px 0px 12px;=
+ }
+------MultipartBoundary--c4gMSQqKZDDKwfemxxptTnsAbYx5fW6ou7jYaNhgk7------
